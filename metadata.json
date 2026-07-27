@@ -1,0 +1,6 @@
+{
+  "name": "AppKost",
+  "description": "Premium multi-role Boarding House (Kost) booking & management platform featuring full admin dashboards, owner portfolios, and tenant rental portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "520493612985",
+    "firebase_url": "https://aplikasibokingkamarasrama-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "aplikasibokingkamarasrama",
+    "storage_bucket": "aplikasibokingkamarasrama.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520493612985:android:8944ac86673224d7c9c068",
+        "android_client_info": {
+          "package_name": "com.example"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "520493612985-o2athb2pf3r3r0k68c5pi4ddpno6ugoe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNM2pRTIPlHXjC9hUGZxlA0YuD1vc52Vw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "520493612985-o2athb2pf3r3r0k68c5pi4ddpno6ugoe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520493612985:android:8944ac86673224d7c9c068",
+        "android_client_info": {
+          "package_name": "com.samuel.appkost"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "520493612985-o2athb2pf3r3r0k68c5pi4ddpno6ugoe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNM2pRTIPlHXjC9hUGZxlA0YuD1vc52Vw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "520493612985-o2athb2pf3r3r0k68c5pi4ddpno6ugoe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

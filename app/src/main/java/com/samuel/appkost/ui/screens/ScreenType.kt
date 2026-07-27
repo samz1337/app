@@ -1,0 +1,35 @@
+package com.samuel.appkost.ui.screens
+
+sealed class Screen {
+    object WelcomePermissions : Screen()
+    object Login : Screen()
+    object TenantHome : Screen()
+    data class TenantKostDetail(val kostId: Int) : Screen()
+    object TenantBookings : Screen()
+    object TenantWallet : Screen()
+    object TenantChatList : Screen()
+    data class TenantChatDetail(val otherUserId: Int, val otherUserName: String) : Screen()
+    
+    object OwnerHome : Screen()
+    object OwnerAddKost : Screen()
+    object OwnerKosts : Screen()
+    object OwnerBookings : Screen()
+    object OwnerWallet : Screen()
+    object OwnerChatList : Screen()
+    data class OwnerChatDetail(val otherUserId: Int, val otherUserName: String) : Screen()
+
+    object AdminHome : Screen()
+    object AdminUsers : Screen()
+    object AdminOwners : Screen()
+    object AdminKosts : Screen()
+    object AdminBookings : Screen()
+    object AdminPayments : Screen()
+    object AdminPayouts : Screen()
+    object AdminTopUps : Screen()
+    object AdminChats : Screen()
+    object AdminReviews : Screen()
+    object AdminNotifications : Screen()
+    object AdminSettings : Screen()
+    object AdminAuditLogs : Screen()
+    object Profile : Screen()
+}
